@@ -1,0 +1,76 @@
+{
+  "data_source": "UCI ML Repository via ucimlrepo (id=296)",
+  "is_synthetic": false,
+  "n_raw": 101766,
+  "n_unique_patients": 71518,
+  "n_cohort": 69970,
+  "readmit_30d_rate": 0.0897,
+  "engine": "statsmodels",
+  "n_readmit": 6277,
+  "overall_rate_pct": 8.97,
+  "cv_auc_mean": 0.638,
+  "cv_auc_sd": 0.008,
+  "cv_pr_auc_mean": 0.152,
+  "top_decile_precision": 0.18,
+  "top_decile_recall": 0.201,
+  "top_risk_increasing": [
+    {
+      "label": "Discharge to: Post-acute facility (vs Home)",
+      "aOR": 2.1661256692339057,
+      "ci_low": 2.013520968669767,
+      "ci_high": 2.3302962759875667,
+      "p_value": 1.5990764001083702e-95
+    },
+    {
+      "label": "Discharge to: Other (vs Home)",
+      "aOR": 1.6690535289610453,
+      "ci_low": 1.5173321460037597,
+      "ci_high": 1.83594586714201,
+      "p_value": 5.954939219924139e-26
+    },
+    {
+      "label": "Prior inpatient visits (per visit)",
+      "aOR": 1.4051656647439037,
+      "ci_low": 1.3610577060844697,
+      "ci_high": 1.450703035255903,
+      "p_value": 4.88807189488019e-97
+    },
+    {
+      "label": "On diabetes medication",
+      "aOR": 1.2570853767168397,
+      "ci_low": 1.1665866634127096,
+      "ci_high": 1.354604586111457,
+      "p_value": 1.9477374399788824e-09
+    },
+    {
+      "label": "Discharge to: Home health (vs Home)",
+      "aOR": 1.2380558702694775,
+      "ci_low": 1.1354192018156648,
+      "ci_high": 1.349970421019496,
+      "p_value": 1.3221923943721653e-06
+    }
+  ],
+  "top_protective": [
+    {
+      "label": "Primary dx: Respiratory (vs Other)",
+      "aOR": 0.8200144831922189,
+      "ci_low": 0.7402786506486572,
+      "ci_high": 0.9083387073986283,
+      "p_value": 0.00014351931101746405
+    },
+    {
+      "label": "Race: Unknown (vs Caucasian)",
+      "aOR": 0.8379861651093681,
+      "ci_low": 0.7025557764512506,
+      "ci_high": 0.9995232214326991,
+      "p_value": 0.049379235681611205
+    },
+    {
+      "label": "Age: <40 (vs 60-69)",
+      "aOR": 0.840275426320815,
+      "ci_low": 0.7319707556153311,
+      "ci_high": 0.9646051931201484,
+      "p_value": 0.01344116360743033
+    }
+  ]
+}

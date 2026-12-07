@@ -1,0 +1,35 @@
+dimension,level,n,readmits
+Overall,All patients,69970,6277
+Age bracket,[0-10),153,3
+Age bracket,[10-20),534,26
+Age bracket,[20-30),1121,83
+Age bracket,[30-40),2692,188
+Age bracket,[40-50),6828,506
+Age bracket,[50-60),12349,879
+Age bracket,[60-70),15683,1412
+Age bracket,[70-80),17748,1817
+Age bracket,[80-90),11102,1195
+Age bracket,[90-100),1760,168
+Gender,Female,37229,3361
+Gender,Male,32741,2916
+Primary diagnosis,Circulatory,21383,2067
+Primary diagnosis,Diabetes,5748,524
+Primary diagnosis,Digestive,6487,520
+Primary diagnosis,Genitourinary,3440,309
+Primary diagnosis,Injury,4692,506
+Primary diagnosis,Musculoskeletal,4064,341
+Primary diagnosis,Neoplasms,2538,230
+Primary diagnosis,Other,12132,1089
+Primary diagnosis,Respiratory,9486,691
+Length of stay (days),1-2,22646,1618
+Length of stay (days),3-4,21910,1857
+Length of stay (days),5-7,15649,1650
+Length of stay (days),8+,9765,1152
+Prior inpatient visits,0,61779,5015
+Prior inpatient visits,1,5794,747
+Prior inpatient visits,2,1501,278
+Prior inpatient visits,3+,896,237
+Medication change,Medication changed,31489,2971
+Medication change,No medication change,38481,3306
+HbA1c testing,Not tested,57125,5199
+HbA1c testing,Tested,12845,1078

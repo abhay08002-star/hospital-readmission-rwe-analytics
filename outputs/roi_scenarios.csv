@@ -1,0 +1,5 @@
+strategy,enrolled_per_10k,readmissions_in_enrolled,readmissions_avoided,gross_savings_usd,program_cost_usd,net_savings_usd,roi_ratio,cost_per_readmission_avoided,break_even_cost_per_enrolled
+Enrol through Tier 1,1000,180.2,27.0,410902,400000,10902,1.03,14797,411
+Enrol through Tier 2,3000,429.2,64.4,978539,1200000,-221461,0.82,18640,326
+Enrol through Tier 3,6000,679.6,101.9,1549435,2400000,-850565,0.65,23544,258
+Enrol through Tier 4,10000,897.1,134.6,2045385,4000000,-1954615,0.51,29725,205

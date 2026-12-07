@@ -1,0 +1,9 @@
+med_change_label,hba1c_tested,a1c_result,n_patients,n_readmit_30d,readmit_rate_pct,ci95_low_pct,ci95_high_pct
+Medication changed,Not tested,None,24408,2359,9.66,9.3,10.04
+Medication changed,Tested,>7,1415,125,8.83,7.46,10.43
+Medication changed,Tested,>8,4058,348,8.58,7.75,9.48
+Medication changed,Tested,Norm,1608,139,8.64,7.37,10.12
+No medication change,Not tested,None,32717,2840,8.68,8.38,8.99
+No medication change,Tested,>7,1450,121,8.34,7.03,9.88
+No medication change,Tested,>8,2181,161,7.38,6.36,8.56
+No medication change,Tested,Norm,2133,184,8.63,7.51,9.89

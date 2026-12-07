@@ -1,0 +1,5 @@
+step,n
+Raw encounters,101766
+Unique patients (first encounter only),71518
+After excluding death/hospice discharges,69973
+Final analytic cohort (valid gender),69970

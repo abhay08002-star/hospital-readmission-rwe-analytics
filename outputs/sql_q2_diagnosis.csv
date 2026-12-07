@@ -1,0 +1,10 @@
+diag_group,n_patients,pct_of_cohort,n_readmit_30d,readmit_rate_pct,avg_los_days,risk_rank,ci95_low_pct,ci95_high_pct
+Injury,4692,6.71,506,10.78,4.5,1,9.93,11.7
+Circulatory,21383,30.56,2067,9.67,4.17,2,9.28,10.07
+Diabetes,5748,8.21,524,9.12,4.21,3,8.4,9.89
+Neoplasms,2538,3.63,230,9.06,5.15,4,8.01,10.24
+Genitourinary,3440,4.92,309,8.98,4.03,5,8.07,9.98
+Other,12132,17.34,1089,8.98,4.61,6,8.48,9.5
+Musculoskeletal,4064,5.81,341,8.39,3.83,7,7.58,9.28
+Digestive,6487,9.27,520,8.02,4.28,8,7.38,8.7
+Respiratory,9486,13.56,691,7.28,4.04,9,6.78,7.82
