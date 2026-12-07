@@ -1,0 +1,15 @@
+# data (re-created by src/01_load_data.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+~$*.xlsx
+*.xlsm
+.DS_Store
